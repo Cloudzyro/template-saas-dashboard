@@ -161,7 +161,7 @@ export function BillingView() {
                 )}
               </div>
               <p className="mt-3">
-                <span className="num font-mono text-[28px] leading-none">${p.price}</span>
+                <span className="num font-mono text-[28px] leading-none">£{p.price}</span>
                 <span className="ml-1 text-[13px] text-muted">a month</span>
               </p>
               <div className="perforation my-5" />
