@@ -117,7 +117,7 @@ export function BillingView() {
             </div>
           </dl>
           <p className="mt-4 text-[13px] text-muted">
-            Labels over the plan cost ${period.overagePerLabel} each. Nothing stops working
+            Labels over the plan cost {period.overagePerLabel * 100}p each. Nothing stops working
           </p>
         </Card>
 
@@ -137,7 +137,7 @@ export function BillingView() {
             <span className="text-[14px] text-fg-2">Estimated total</span>
             <span className="num font-mono text-[20px]">{money(total)}</span>
           </div>
-          <p className="mt-1 text-[12px] text-muted">Before tax</p>
+          <p className="mt-1 text-[12px] text-muted">Includes VAT at 20%</p>
           <p className="mt-auto pt-6 text-[13px] text-fg-2">
             Charged to {paymentMethod.brand} ending {paymentMethod.last4}
           </p>
@@ -240,7 +240,7 @@ export function BillingView() {
             : `The change applies on ${nextInvoice.date}. Until then you keep ${n(plan.labels)} labels a month.`}
         </p>
         <p className="mt-3 text-[14px]">
-          <span className="num font-mono">${switchTo?.price}</span> <span className="text-muted">a month from then on</span>
+          <span className="num font-mono">£{switchTo?.price}</span> <span className="text-muted">a month from then on</span>
         </p>
         <div className="mt-6 flex justify-end gap-2">
           <button type="button" className={btn.secondary} onClick={() => setSwitchTo(null)}>

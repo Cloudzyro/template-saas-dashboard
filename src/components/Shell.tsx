@@ -61,7 +61,7 @@ function OrgSwitcher() {
       {open && (
         <ul
           role="listbox"
-          aria-label="Organizations"
+          aria-label="Organisations"
           className="enter absolute inset-x-0 top-14 z-30 rounded-lg border border-line-strong bg-card p-1 shadow-[0_8px_24px_rgba(0,0,0,0.25)]"
         >
           {organizations.map((org) => (

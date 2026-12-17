@@ -75,7 +75,7 @@ export function KeysView() {
       env,
       scope,
       key: sampleKey(env),
-      created: new Date().toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }),
+      created: new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }),
       lastUsed: "Never",
     };
     setKeys((v) => [k, ...v]);

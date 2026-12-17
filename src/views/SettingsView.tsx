@@ -55,9 +55,9 @@ export function SettingsView() {
 
   return (
     <div className="enter">
-      <PageHeader title="Settings" sub="Organization details, webhooks and the emails we send you" />
+      <PageHeader title="Settings" sub="Organisation details, webhooks and the emails we send you" />
 
-      <Section title="Organization" sub="Shown on invoices and used as the default return address on labels">
+      <Section title="Organisation" sub="Shown on invoices and used as the default return address on labels">
         <form onSubmit={profile.onSubmit} className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div className="sm:col-span-2">
             <Label htmlFor="org-name">Name</Label>
